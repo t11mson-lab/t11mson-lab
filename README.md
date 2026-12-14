@@ -10,7 +10,7 @@
 
 ---
 
-### 🙋 About me
+### About me
 
 I'm Timur — a full-stack developer and a 3rd-year college student.
 I mostly write **Python**, **JavaScript** and **C#**, and have a basic knowledge of Java and Kotlin for mobile, and C++. I take projects from idea to release: websites, mobile apps, desktop software.
@@ -25,7 +25,7 @@ I use AI in my workflow. I work on back-end and front-end, set up and maintain s
 
 ---
 
-### 🙋 Обо мне
+### Обо мне
 
 Я Тимур — full-stack разработчик и студент 3 курса колледжа.
 Пишу в основном на **Python**, **JavaScript** и **C#**, на базовом уровне знаю Java и Kotlin для мобильной разработки, а также C++. Довожу проекты от идеи до релиза: сайты, мобильные приложения, десктопные программы.
