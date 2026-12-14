@@ -29,13 +29,14 @@ I mostly write **Python** and **JavaScript** and like taking a project from idea
 
 Я Тимур — full-stack разработчик и студент 3 курса колледжа.
 Пишу в основном на Python, JavaScript, C#. Поверхностно знаю мобильную Java, Rotlin, C++. Довожу проекты от идеи до релиза: сайты, мобильные приложения, десктопные программы.
+В работе использую ИИ 
 
 - 🗺️ Делал интеграции с картами, системы рассылки писем, собирал Python-приложения в exe
 - 🌐 Сделал платформу для НКО: чат, синхронизация с сервером, роли, адаптивный интерфейс и мобильный клиент
-- 🏆 Участвую в хакатонах, сейчас прохожу практику
+- 🏆 Участвую в хакатонах, ив п одобных мероприятиях
 - 💼 Открыт к фрилансу и интересным проектам
-- 🐧 Сижу на Arch на ThinkPad
-- ⛷️ По выходным работаю инструктором по лыжам
+- 🐧 I`m use Arch on ThinkPad btw
+- ⛷️ Помимо разработки работаю горнолыжным инструктором
 
 ---
 
@@ -63,6 +64,6 @@ I mostly write **Python** and **JavaScript** and like taking a project from idea
 ### 📫 Contact · Связь
 
 <p align="center">
-  <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/ryvyp"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:timati010209@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
